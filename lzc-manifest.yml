@@ -8,8 +8,8 @@ application:
       backend: http://animehelper:3000/
 services:
   animehelper:
-    # upstream: zhouc1230/anime-helper:latest@sha256:db111194e266bf717e5abfdad1554f8cd0bb8c60647d88a54bf186f03151c95b
+    # upstream: zhouc1230/anime-helper:latest@sha256:f34b61f807b3246e1212cbc1293b4596acdfe9089babd0e095a4590c1f32e11f
     # digest pin 使用 amd64 平台级 digest（Action 的 mirror 校验按 target_arch 解析 index 后比较平台 digest）
-    image: docker.1ms.run/zhouc1230/anime-helper:latest@sha256:db111194e266bf717e5abfdad1554f8cd0bb8c60647d88a54bf186f03151c95b
+    image: docker.1ms.run/zhouc1230/anime-helper:latest@sha256:f34b61f807b3246e1212cbc1293b4596acdfe9089babd0e095a4590c1f32e11f
     binds:
       - /lzcapp/var/db:/app/db
